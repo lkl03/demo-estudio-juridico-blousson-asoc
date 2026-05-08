@@ -1,2 +1,7 @@
-# demo-estudio-juridico-blousson-asoc
-Demo web para Estudio Jurídico Blousson &amp; Asoc. — diseñada por eterlab.
+# Estudio Jurídico Blousson & Asoc.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
